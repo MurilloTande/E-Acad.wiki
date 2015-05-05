@@ -4,7 +4,13 @@
 </head>
 <body>
 
-<iframe width="420" height="500" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="http://pdfsr.com/embed/projeto-e-acad.pdf/420/500"></iframe><div style="font-size: 11px; width: 420px;"><a href="http://pdfsr.com/download/projeto-e-acad.pdf" target="_blank">Download Document</a></div>
+<object data="http://pdfsr.com/embed/projeto-e-acad.pdf" type="application/pdf" width="100%" height="100%">
+ 
+  <p>It appears you don't have a PDF plugin for this browser.
+  No biggie... you can <a href="http://pdfsr.com/embed/projeto-e-acad.pdf">click here to
+  download the PDF file.</a></p>
+  
+</object>
 
 </body>
 </html>
