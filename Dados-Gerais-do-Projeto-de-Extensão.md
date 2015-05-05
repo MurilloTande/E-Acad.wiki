@@ -4,7 +4,7 @@
 </head>
 <body>
 
-<embed src="https://www.dropbox.com/s/y069k69hotfxwx4/projeto-e-acad.pdf?dl=0" type="application/pdf" />
+<embed src="http://pdfsr.com/embed/projeto-e-acad.pdf" type="application/pdf" />
 
 </body>
 </html>
