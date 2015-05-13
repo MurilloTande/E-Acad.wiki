@@ -7,7 +7,7 @@
 Diagrama UC do E-Acad:
 <p>
 <img
-src="http://imageshack.com/a/img633/400/H4nXRG.png"
+src="http://imageshack.com/a/img673/3640/K1IVol.jpg"
 width="900" height="600">
 </p>
 </body>
