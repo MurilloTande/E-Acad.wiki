@@ -7,8 +7,8 @@
 Diagrama de classes do E-Acad:
 <p>
 <img
-src="http://imageshack.com/a/img673/3681/kcrPTO.jpg"
-width="900" height="600">
+http://imageshack.com/a/img913/9458/OapCMg.png
+width="1200" height="750">
 </p>
 </body>
 </html>
