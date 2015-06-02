@@ -1,6 +1,6 @@
 <html>
 	<head>
-		<h1><title> Requisitos Funcionais </title></h1>		
+		<h1><title> Requisitos Não-Funcionais </title></h1>		
 	</head>
           <h5> Aqui estão definidas as funções que o sistema deve realizar. Os requisitos estão agrupados de acordo com suas características.</h5>
 
